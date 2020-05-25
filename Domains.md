@@ -1,5 +1,3 @@
-# Domains
-
 ## Subdomains
 
 Each blog has a subdomain set by the user eg: herman.bearblog.dev
