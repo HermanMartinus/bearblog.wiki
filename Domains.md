@@ -12,4 +12,4 @@ Once you have a domain registered, add the following DNS record:
 |---|---|---|---|
 |CNAME|{your domain or subdomain}|{user subdomain}.bearblog.dev|3600|
 
-Back in the bearblog dashboard, add the domain to the Custom Domain field. 
+Back in the bearblog dashboard, add the domain to the Custom Domain field. Give up to 5 minutes for the DNS records to propagate. 
