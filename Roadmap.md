@@ -1,5 +1,5 @@
 ## Planned
-- Categories/Tags
+- Categories/Tags (tags added for SEO, still need to filter by tags on posts page)
 - LaTeX support
 - Code highlighting
 - RSS feed
