@@ -5,9 +5,10 @@
 - RSS feed
 - *Privacy respecting analytics*
 - *Rudimentary custom styling*
-- *Email list (mailchimp integration)*
+- *Email list (Mailchimp integration)*
 
 ## Under consideration
+- *CDN for user blogs*
 - Discovery section/Blog feed
 - Terminal support
 - Preview blog
@@ -15,3 +16,4 @@
 
 ## Completed
 - Custom domain support
+- SSL for subdomains
