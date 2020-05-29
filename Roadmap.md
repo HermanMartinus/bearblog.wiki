@@ -10,7 +10,7 @@
 ## Under consideration
 - *CDN for user blogs*
 - Discovery section/Blog feed
-- Terminal support
+- View and navigate blogs in terminal
 - Preview blog
 - *SSL certificates for custom domains*
 
