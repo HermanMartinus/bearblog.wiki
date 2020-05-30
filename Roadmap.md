@@ -2,7 +2,6 @@
 - Categories/Tags (tags added for SEO, still need to filter by tags on posts page)
 - LaTeX support
 - Code highlighting
-- RSS feed
 - *Privacy respecting analytics*
 - *Rudimentary custom styling*
 - *Email list (Mailchimp integration)*
@@ -17,3 +16,4 @@
 - Custom domain support
 - SSL for subdomains
 - Preview post
+- RSS feed
