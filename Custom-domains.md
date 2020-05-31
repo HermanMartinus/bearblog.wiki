@@ -9,7 +9,7 @@ Back in the bearblog dashboard, add the domain to the Custom Domain field.
 
 **Note: We don't currently provide SSL cetificates, so .dev and .app domains will only work if set up through a CDN like [Cloudflare](https://cloudflare.com) with proxy enabled and set to Flexible.**
 
-## Set up HTTPS
+## Set up HTTPS on custom domain
 
 - Create a Cloudflare account at [Cloudflare.com](https://cloudflare.com).
 - Move your domain name server to Cloudflare DNS server to the nameservers Cloudflare provides.
