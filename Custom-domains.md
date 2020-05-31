@@ -8,3 +8,12 @@ Once you have a domain registered, add the following DNS record:
 Back in the bearblog dashboard, add the domain to the Custom Domain field. 
 
 **Note: We don't currently provide SSL cetificates, so .dev and .app domains will only work if set up through a CDN like [Cloudflare](https://cloudflare.com) with proxy enabled and set to Flexible.**
+
+## Set up HTTPS
+
+- Create a Cloudflare account at [Cloudflare.com](https://cloudflare.com).
+- Move your domain name server to Cloudflare DNS server to the nameservers Cloudflare provides.
+- Create a CNAME record as stated above.
+- Go to tab SSL-TLS on the Cloudflare page and select your SSL/TLS encryption mode to `Flexible`.
+
+![TLS Setup](https://i.imgur.com/qU70UZv.png)
