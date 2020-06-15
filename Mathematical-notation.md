@@ -1,6 +1,6 @@
-Bear has partial support for LaTeX, MathML and Ascii notation to allow for the display of equations.
-
 **Note: Bear does not have full LaTeX support, it just has enough to display equations and other useful tools.**
+
+Bear has partial support for LaTeX, MathML and Ascii notation to allow for the display of equations.
 
 An equation can be added inline by enclosing the equations with `$` signs:
 ```
@@ -8,6 +8,7 @@ In physics, the mass-energy equivalence is stated by the equation $E=mc^2$, disc
 ```
 
 An equation can be added on it's own line by using the following syntax:
+
 ```
 \begin{equation}
 E=mc^2
