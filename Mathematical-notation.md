@@ -1,5 +1,7 @@
 Bear has partial support for LaTeX, MathML and Ascii notation to allow for the display of equations.
 
+**Note: Bear does not have full LaTeX support, it just has enough to display equations and other useful tools.**
+
 An equation can be added inline by enclosing the equations with `$` signs:
 ```
 In physics, the mass-energy equivalence is stated by the equation $E=mc^2$, discovered in 1905 by Albert Einstein.
