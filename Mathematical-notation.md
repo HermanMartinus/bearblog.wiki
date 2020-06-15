@@ -1,5 +1,5 @@
 **Note: Bear does not have full LaTeX support, it just has enough to display equations and other useful tools.**
-
+**Adding mathematical notation to your page will also make the page heavier as it will import a font and some JS to display the equations.**
 Bear has partial support for LaTeX, MathML and Ascii notation to allow for the display of equations.
 
 An equation can be added inline by enclosing the equations with `$` signs:
