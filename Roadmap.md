@@ -5,7 +5,7 @@
 - *Basic stats*
 - *Privacy respecting analytics*
 - *Custom styling*
-- *Email list + Mailchimp/Email Octopus integration*
+- *Email list + emailer integration (eg: buttondown)*
 
 ## Under consideration
 - LaTeX support
