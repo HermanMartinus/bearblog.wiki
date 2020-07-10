@@ -1,5 +1,6 @@
 ## Planned
 - Better MD editor (maybe just a bigger font and more space)
+- Markdown Table of Content
 - *CDN for user blogs*
 - *Basic stats*
 - *Privacy respecting analytics*
