@@ -6,7 +6,7 @@
 - *Privacy respecting analytics*
 - *Custom styling*
 - *Email list + emailer integration (eg: buttondown)*
-- LaTeX support
+- [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 
 ## Under consideration
 - Code highlighting
