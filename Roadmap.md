@@ -1,21 +1,20 @@
 ## Planned
-- Better MD editor (maybe just a bigger font and more space)
-- Dark mode
-- Markdown Table of Content
+- Better algorithm for discover feed
+- *Dark mode*
 - *CDN for user blogs*
 - *Basic stats*
 - *Privacy respecting analytics*
 - *Custom styling*
 - *Email list + emailer integration (eg: buttondown)*
-- [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
+- *[LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)*
 
 ## Under consideration
-- Code highlighting
+- Upload .md
 - Blog API
-- Better algorithm for discover feed
 - *SSL certificates for custom domains*
 
 ## Completed
+- Markdown Table of Content
 - Categories/Tagging
 - Discovery section/Blog feed
 - Custom domain support
