@@ -14,7 +14,8 @@
 - *SSL certificates for custom domains*
 
 ## Completed
-- Markdown Table of Content
+- Added a blog review process to prevent spam of the discovery feed
+- Markdown Table of Content (internal linking)
 - Categories/Tagging
 - Discovery section/Blog feed
 - Custom domain support
