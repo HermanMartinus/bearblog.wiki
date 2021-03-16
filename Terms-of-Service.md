@@ -88,4 +88,4 @@ If any part of this Agreement is held invalid or unenforceable, that part will b
 You may assign your rights under this Agreement to any party that consents to, and agrees to be bound by, its terms and conditions; Bear may assign its rights under this Agreement without condition. This Agreement will be binding upon and will inure to the benefit of the parties, their successors and permitted assigns.
 
 ## Questions
-Any questions about this Terms of Service should be addressed to hfbmartinus@gmail.com.
+Any questions about this Terms of Service should be addressed to hi@bearblog.dev.
