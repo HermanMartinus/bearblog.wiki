@@ -22,4 +22,4 @@ If you choose to provide bearblog.dev with your information, you consent to the 
 We may periodically update this policy. We will notify you about significant changes in the way we treat personal information by sending a notice to the primary email address specified in your bearblog.dev primary account holder information or by placing a prominent notice on our site.
 
 ## Questions
-Any questions about this Privacy Policy should be addressed to hfbmartinus@gmail.com.
+Any questions about this Privacy Policy should be addressed to hi@bearblog.dev.
