@@ -17,3 +17,14 @@ Back in the bearblog dashboard, add the domain to the Custom Domain field.
 - Go to tab SSL-TLS on the Cloudflare page and select your SSL/TLS encryption mode to `Flexible`.
 
 ![TLS Setup](https://i.imgur.com/qU70UZv.png)
+
+## Set up the www subdomain
+
+If you would like to have a *www* subdomain (eg: https://www.example.com) add the following DNS record:
+|Type|Name|Content|TTL|
+|---|---|---|---|
+|CNAME|www|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
+
+Then in your domain manager set up a page rule that forwards *www* to https://{your domain}
+
+![Page rule](https://imgur.com/BnI0MJL.png)
