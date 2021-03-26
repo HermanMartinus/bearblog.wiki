@@ -1,8 +1,6 @@
 ## Planned
 - Better algorithm for discover feed
-- Commenting
-- Upload .md for post
-- Email list + emailer integration (eg: buttondown)
+- Email subscriber list
 - CDN for user blogs
 - [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 
@@ -10,10 +8,14 @@
 ## Under consideration
 
 - Code highlighting
+- Mermaid flowcharts
+- Email to post
 - Blog API
 - SSL certificates for custom domains
 
 ## Completed
+- Update email address functionality
+- Integrated Fathom analytics
 - Custom emoji favicon
 - Custom styling
 - Privacy respecting analytics
