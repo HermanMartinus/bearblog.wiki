@@ -1,4 +1,4 @@
-To create a custom domain for your blog you'll have to register a domain with a domain registrar such as [Domains.com](https://domain.mno8.net/a1nXmN).
+To create a custom domain for your blog you'll have to register a domain with a domain registrar such as [Domain.com](https://domain.mno8.net/a1nXmN).
 Once you have a domain registered, add the following DNS record:
 
 |Type|Name|Content|TTL|
