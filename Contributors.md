@@ -14,11 +14,11 @@
 
 ## Once-off contributions
 
-Jakob
-Jack - http://www.jackdiver.com
-Joseph - https://jas.bearblog.dev
-Bryan
-Bill
+* Jakob
+* Jack - http://www.jackdiver.com
+* Joseph - https://jas.bearblog.dev
+* Bryan
+* Bill
 
 
 
