@@ -11,6 +11,7 @@
 * Aaron - https://aaron.bearblog.dev
 * Nic - https://nic.bearblog.dev
 * Scott - http://scottmorrison.dev
+* Mia - https://yunru.se
 
 ## Once-off contributions
 
