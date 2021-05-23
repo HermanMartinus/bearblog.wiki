@@ -12,6 +12,7 @@
 * Nic - https://nic.bearblog.dev
 * Scott - http://scottmorrison.dev
 * Mia - https://yunru.se
+* Griffin - https://griffin-arkilic.bearblog.dev
 
 ## Once-off contributions
 
