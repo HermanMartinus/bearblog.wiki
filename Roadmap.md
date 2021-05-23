@@ -1,6 +1,6 @@
 ## Planned
+- Email subscribers on new post
 - Better algorithm for discover feed
-- Email subscriber list
 - CDN for user blogs
 - [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 
@@ -14,6 +14,7 @@
 - SSL certificates for custom domains
 
 ## Completed
+- Email subscriber list
 - Update email address functionality
 - Integrated Fathom analytics
 - Custom emoji favicon
