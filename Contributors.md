@@ -13,6 +13,7 @@
 * Scott - http://scottmorrison.dev
 * Mia - https://yunru.se
 * Griffin - https://griffin-arkilic.bearblog.dev
+* Stephen - https://lamda-chops.bearblog.dev
 
 ## Once-off contributions
 
