@@ -2,18 +2,19 @@
 
 * Johann - https://philipp.bearblog.dev
 * Shavin - https://shavin.bearblog.dev
-* Samuel - http://dispencing.com
+* Samuel - https://dispencing.com
 * Anthony - http://50percentbanana.com
 * Joseph - https://nbsp.bearblog.dev
-* Shane - http://shanecleveland.net
+* Shane - https://shanecleveland.net
 * James - https://seigel.bearblog.dev
 * Marcus - https://blogzeroex.bearblog.dev
 * Aaron - https://aaron.bearblog.dev
 * Nic - https://nic.bearblog.dev
-* Scott - http://scottmorrison.dev
+* Scott - https://scottmorrison.dev
 * Mia - https://yunru.se
 * Griffin - https://griffin-arkilic.bearblog.dev
 * Stephen - https://lamda-chops.bearblog.dev
+* Blithe Femme - https://blog.blithefem.me
 
 ## Once-off contributions
 
