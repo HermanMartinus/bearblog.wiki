@@ -16,7 +16,7 @@
 * Stephen - https://lamda-chops.bearblog.dev
 * Blithe Femme - https://blog.blithefem.me
 * Ian - https://iwparker.bearblog.dev
-* Skyler - https://hyperlinkhex.bearblog.dev
+* S. David - https://hyperlinkhex.bearblog.dev
 
 ## Once-off contributions
 
