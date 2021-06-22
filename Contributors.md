@@ -9,7 +9,6 @@
 * James - https://seigel.bearblog.dev
 * Marcus - https://blogzeroex.bearblog.dev
 * Aaron - https://aaron.bearblog.dev
-* Nic - https://nic.bearblog.dev
 * Scott - https://scottmorrison.dev
 * Mia - https://yunru.se
 * Griffin - https://griffin-arkilic.bearblog.dev
@@ -26,6 +25,7 @@
 * Joseph - https://jas.bearblog.dev
 * Bryan
 * Bill
+* Nic - https://nic.bearblog.dev
 
 
 
