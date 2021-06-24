@@ -7,13 +7,13 @@
 
 ## Under consideration
 
-- Code highlighting
 - Mermaid flowcharts
 - Email to post
 - Blog API
 - SSL certificates for custom domains
 
 ## Completed
+- Code highlighting
 - Email subscriber list
 - Update email address functionality
 - Integrated Fathom analytics
