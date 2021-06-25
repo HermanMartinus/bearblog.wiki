@@ -17,6 +17,7 @@
 * Ian - https://iwparker.bearblog.dev
 * S. David - https://hyperlinkhex.bearblog.dev
 * John - https://johnnygainer.bearblog.dev
+* Dog Roger - https://dogroger.bearblog.dev
 
 ## Once-off contributions
 
