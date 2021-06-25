@@ -1,4 +1,6 @@
-## A big thanks to the awesome patrons supporting this project
+# A big thanks to the awesome patrons supporting this project
+
+## Recurring contributions
 
 * Johann - https://philipp.bearblog.dev
 * Shavin - https://shavin.bearblog.dev
