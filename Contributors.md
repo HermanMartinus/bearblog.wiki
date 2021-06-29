@@ -21,6 +21,7 @@
 * John - https://johnnygainer.bearblog.dev
 * Dog Roger - https://dogroger.bearblog.dev
 * Benoit - https://hamelin.bearblog.dev
+* Alex - https://blog.pentlander.com
 
 ## Once-off contributions
 
