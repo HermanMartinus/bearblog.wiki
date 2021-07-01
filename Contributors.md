@@ -22,6 +22,7 @@
 * Dog Roger - https://dogroger.bearblog.dev
 * Benoit - https://hamelin.bearblog.dev
 * Alex - https://blog.pentlander.com
+* Radio Szczumic 🎙️ - https://szczumic.bearblog.dev
 
 ## Once-off contributions
 
