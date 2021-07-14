@@ -7,4 +7,4 @@ Useful links:
 - Check out the [roadmap](https://github.com/HermanMartinus/bearblog/wiki/roadmap)
 
 *Please log any bugs and suggestions as [issues](https://github.com/HermanMartinus/bearblog/issues).*
-[Get in touch](mailto:hfbmartinus@gmail.com) if you have any questions. 
+[Get in touch](mailto:hi@bearblog.dev) if you have any questions. 
