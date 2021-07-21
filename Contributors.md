@@ -23,6 +23,7 @@
 * Benoit - https://hamelin.bearblog.dev
 * Alex - https://blog.pentlander.com
 * Radio Szczumic 🎙️ - https://szczumic.bearblog.dev
+* Warwick - https://rundownreplicant.com/
 
 ## Once-off contributions
 
