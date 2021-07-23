@@ -24,6 +24,7 @@
 * Alex - https://blog.pentlander.com
 * Radio Szczumic 🎙️ - https://szczumic.bearblog.dev
 * Warwick - https://rundownreplicant.com/
+* Bob - https://mixedresults.bearblog.dev
 
 ## Once-off contributions
 
