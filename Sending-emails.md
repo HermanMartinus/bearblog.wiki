@@ -1,6 +1,6 @@
-Bear does not currently support sending emails to subscribers.
+Bear does not currently send emails to subscribers.
 
-Here's what we suggest:
+Some suggestions:
 
 ### For fewer than 500 subscribers
 
