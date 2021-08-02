@@ -23,8 +23,9 @@
 * Benoit - https://hamelin.bearblog.dev
 * Alex - https://blog.pentlander.com
 * Radio Szczumic 🎙️ - https://szczumic.bearblog.dev
-* Warwick - https://rundownreplicant.com/
+* Warwick - https://rundownreplicant.com
 * Bob - https://mixedresults.bearblog.dev
+* A. S. Coulibaly - https://aureliesophiecoulibaly-new.bearblog.dev
 
 ## Once-off contributions
 
