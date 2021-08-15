@@ -26,6 +26,7 @@
 * Warwick - https://rundownreplicant.com
 * Bob - https://mixedresults.bearblog.dev
 * A. S. Coulibaly - https://aureliesophiecoulibaly-new.bearblog.dev
+* Timo - https://www.timocarlier.be
 
 ## Once-off contributions
 
