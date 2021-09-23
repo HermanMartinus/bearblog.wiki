@@ -30,7 +30,7 @@
 
 ## Once-off contributions
 
-* Russel - https://russ.bearblog.dev
+* Russ - https://russ.bearblog.dev
 * Jakob
 * Jack - http://www.jackdiver.com
 * Joseph - https://jas.bearblog.dev
