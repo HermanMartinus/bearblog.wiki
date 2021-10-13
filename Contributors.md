@@ -27,6 +27,7 @@
 * Bob - https://mixedresults.bearblog.dev
 * A. S. Coulibaly - https://aureliesophiecoulibaly-new.bearblog.dev
 * Timo - https://www.timocarlier.be
+* Ben - https://www.benplays.games
 
 ## Once-off contributions
 
