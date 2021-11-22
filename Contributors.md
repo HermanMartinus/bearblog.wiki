@@ -29,6 +29,7 @@
 * Timo - https://www.timocarlier.be
 * Ben - https://www.benplays.games
 * Eric - https://blog.ericfrisch.com
+* Will - https://inadequate.bearblog.dev
 
 ## Once-off contributions
 
