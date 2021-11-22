@@ -28,6 +28,7 @@
 * A. S. Coulibaly - https://aureliesophiecoulibaly-new.bearblog.dev
 * Timo - https://www.timocarlier.be
 * Ben - https://www.benplays.games
+* Eric - https://blog.ericfrisch.com
 
 ## Once-off contributions
 
