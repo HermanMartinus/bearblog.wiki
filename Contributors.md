@@ -30,6 +30,7 @@
 * Ben - https://www.benplays.games
 * Eric - https://blog.ericfrisch.com
 * Will - https://inadequate.bearblog.dev
+* Delfina - https://youngdelfi.bearblog.dev
 
 ## Once-off contributions
 
