@@ -31,6 +31,7 @@
 * Eric - https://blog.ericfrisch.com
 * Will - https://inadequate.bearblog.dev
 * Delfina - https://youngdelfi.bearblog.dev
+* Vasu - https://vbh.ai
 
 ## Once-off contributions
 
