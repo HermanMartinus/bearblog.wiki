@@ -32,6 +32,7 @@
 * Will - https://inadequate.bearblog.dev
 * Delfina - https://youngdelfi.bearblog.dev
 * Vasu - https://vbh.ai
+* Astryd - https://astrydpark.bearblog.dev
 
 ## Once-off contributions
 
