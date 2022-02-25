@@ -25,4 +25,4 @@ And finally, using custom Bear markdown syntax for adding external links:
 [Buy me a coffee](tab:https://buymeacoffee.com/hermanmartinus)
 ```
 
-[Buy me a coffee](tab:https://buymeacoffee.com/hermanmartinus)
+[Buy me a coffee](https://buymeacoffee.com/hermanmartinus){:target="_blank"}
