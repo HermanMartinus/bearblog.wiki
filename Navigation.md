@@ -7,6 +7,8 @@ The following is a set of 2 links, the first linking to the root `/` and the sec
 ```
 [Home](https://herman.bearblog.dev/) [Blog](https://herman.bearblog.dev/blog/)
 
+---
+
 Adding external links works similarly:
 
 ```
@@ -14,6 +16,8 @@ Adding external links works similarly:
 ```
 
 [Buy me a coffee](https://buymeacoffee.com/hermanmartinus)
+
+---
 
 And finally, using custom Bear markdown syntax for adding external links:
 
