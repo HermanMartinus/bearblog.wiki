@@ -9,6 +9,15 @@ The following is a set of 2 links, the first linking to the root `/` and the sec
 
 ---
 
+To add a page as a link, set up the page in *Posts* and use the *permalink* as the link address:
+
+```
+[Projects](/projects/)
+```
+[Projects](https://herman.bearblog.dev/projects/)
+
+---
+
 Adding external links works similarly:
 
 ```
