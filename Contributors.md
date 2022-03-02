@@ -33,6 +33,7 @@
 * Delfina - https://youngdelfi.bearblog.dev
 * Vasu - https://vbh.ai
 * Astryd - https://astrydpark.bearblog.dev
+* Tasos - http://tsangiotis.com/
 
 ## Once-off contributions
 
