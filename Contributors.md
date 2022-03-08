@@ -34,6 +34,7 @@
 * Vasu - https://vbh.ai
 * Astryd - https://astrydpark.bearblog.dev
 * Tasos - http://tsangiotis.com/
+* Aryan - http://modestsailing.com
 
 ## Once-off contributions
 
