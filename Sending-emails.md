@@ -8,4 +8,4 @@ If you have fewer than 500 subscribers you can send them an email from your pers
 
 ### For more than 500 subscribers
 
-If you're doing very well, have a decent amount of subscribers, and want to take your newsletter game to the next level, you can use [EmailOctopus](https://emailoctopus.com/?ali=00d97cb0-f3ad-11eb-96e5-06b4694bee2a) as your email client of choice. Simply export your list on Bear and import it into EmailOctopus. 
+If you're doing very well, have a decent amount of subscribers, and want to take your newsletter game to the next level, you can use [EmailOctopus](https://emailoctopus.com/?ali=00d97cb0-f3ad-11eb-96e5-06b4694bee2a), or [TinyLetter](https://tinyletter.com) as your email client of choice. Simply export your list on Bear and import it into EmailOctopus. 
