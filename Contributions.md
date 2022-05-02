@@ -8,7 +8,7 @@ Read more about sponsorware [here](https://github.com/sponsorware/docs)
 ## Contributions and goal
 
 - Current contributions: $240 USD per month
-- **Goal: 1,000 USD per month**
+- **Goal: 2,000 USD per month**
 
 
 ## Features available to contributors
