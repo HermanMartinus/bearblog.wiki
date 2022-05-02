@@ -1,14 +1,14 @@
 ## Planned
-- Email subscribers on new post
+- Blog import/export
 - Better algorithm for discover feed
 - CDN for user blogs
+- Universal "Add to feed" option
 - [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 
 
 ## Under consideration
 
-- Mermaid flowcharts
-- Email to post
+- IPV6 support
 - Blog API
 - SSL certificates for custom domains
 
