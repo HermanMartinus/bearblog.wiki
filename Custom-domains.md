@@ -6,7 +6,7 @@ Once you have a domain registered, add the following DNS record:
 |CNAME|{your domain}|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 |TXT|{your domain}|look-for-the-bear-necessities|3600|
 
-*(If you're having an issue setting a root CNAME record, here's [the solution](https://help.heroku.com/NH44MODG/my-root-domain-isn-t-working-what-s-wrong).)
+*(If you're having an issue setting a root CNAME record, here's [the solution](https://help.heroku.com/NH44MODG/my-root-domain-isn-t-working-what-s-wrong).)*
 
 Back in the bearblog dashboard, add the domain to the Custom Domain field. 
 
