@@ -1,0 +1,24 @@
+## Bear is community funded using a "sponsorware model". 
+
+> Sponsorware is a release strategy for open-source software that enables developers to be compensated for their open-source work with fewer downsides than traditional open-source funding models.
+
+Read more about sponsorware [here](https://github.com/sponsorware/docs)
+
+---
+
+Current contributions: $240 USD per month
+**Goal: ,000 USD per month**
+
+---
+
+**Features available to contributors:**
+- Image uploads
+- Email subscriber lists
+- Beta features
+
+### Once the goal has been reached these features will be made available to everyone.
+
+---
+
+Current use of funds:
+- Paying for coffee while I maintain and improve Bear Blog.
