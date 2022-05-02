@@ -1,4 +1,4 @@
-Bear does not currently send emails to subscribers.
+Bear is not an email tool. It captures emails from subscribers for you to import into your own emailers. 
 
 Some suggestions:
 
