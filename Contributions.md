@@ -26,4 +26,4 @@ Read more about sponsorware [here](https://github.com/sponsorware/docs)
 - Paying for coffee while I maintain and improve Bear Blog.
 - Snacks? 
 
-### You can become a contributor in your [dashboard](https://bearblog.dev/dashboard/upgrade/)
+**You can become a contributor in your [dashboard](https://bearblog.dev/dashboard/upgrade/)**
