@@ -21,17 +21,17 @@ To add a page as a link, set up the page in *Posts* and use the *permalink* as t
 Adding external links works similarly:
 
 ```
-[Buy me a coffee](https://ko-fi.com/herman_the_merman)
+[Example](https://example.com)
 ```
 
-[Buy me a coffee](https://ko-fi.com/herman_the_merman)
+[Example](https://example.com)
 
 ---
 
 And finally, using custom Bear markdown syntax for adding external links:
 
 ```
-[Buy me a coffee](tab:https://ko-fi.com/herman_the_merman)
+[Example](tab:https://example.com)
 ```
 
-[Buy me a coffee](https://ko-fi.com/herman_the_merman)
+[Example](https://example.com)
