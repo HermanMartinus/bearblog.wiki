@@ -15,6 +15,7 @@ Read more about sponsorware [here](https://github.com/sponsorware/docs)
 
 - Image uploads
 - Email subscriber lists
+- Custom domains
 - Beta features
 
 **Once the goal has been reached these features will be made available to everyone.**
