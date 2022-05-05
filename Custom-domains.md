@@ -40,6 +40,7 @@ If you would like to have a *www* subdomain (eg: https://www.example.com) add th
 |---|---|---|---|
 |CNAME|www|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
-Then in your domain manager set up a page rule that forwards *www* to https://{your domain}
+Then in your domain manager set up a page rule that forwards *@* (your root domain) to *www* (your subdomain).
 
-![Page rule](https://imgur.com/BnI0MJL.png)
+This will redirect all traffic from https://example.com to https://www.example.com. Note that in this case the only CNAME record is the *www* subdomain.
+
