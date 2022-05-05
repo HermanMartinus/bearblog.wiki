@@ -1,5 +1,13 @@
-To create a custom domain for your blog you'll have to register a domain with a domain registrar.
-Once you have a domain registered, add the following DNS record:
+You can add a custom domain to your blog. This is a 2 step process:
+1. [Adding DNS records](#adding-dns-records)
+2. [Validating your custom domain](#validating-your-custom-domain)
+3. [Setting up HTTPS (optional)](#setting-up-https-on-your-custom-domain)
+
+Note: We connect to your domains using **CNAME records** only.
+
+## Adding DNS records
+
+Once you have a domain registered with a domain registrar (preferably [Cloudflare](https://cloudflare.com)), add the following DNS records on in your DNS editor:
 
 |Type|Name|Content|TTL|
 |---|---|---|---|
@@ -8,11 +16,14 @@ Once you have a domain registered, add the following DNS record:
 
 *(If you're having an issue setting a root CNAME record, here's [the solution](https://help.heroku.com/NH44MODG/my-root-domain-isn-t-working-what-s-wrong).)*
 
+
+## Validating your custom domain
+
 Back in the bearblog dashboard, add the domain to the Custom Domain field. 
 
 **Note: We don't currently provide SSL cetificates, so .dev and .app domains will only work if set up through a CDN like [Cloudflare](https://cloudflare.com) with proxy enabled and set to Flexible.**
 
-## Set up HTTPS on custom domain
+## Setting up HTTPS on your custom domain
 
 - Create a Cloudflare account at [Cloudflare.com](https://cloudflare.com).
 - Move your domain name server to Cloudflare DNS server to the nameservers Cloudflare provides.
