@@ -2,6 +2,7 @@ You can add a custom domain to your blog. This is a 2 step process:
 1. [Adding DNS records](#adding-dns-records)
 2. [Validating your custom domain](#validating-your-custom-domain)
 3. [Setting up HTTPS (optional)](#setting-up-https-on-your-custom-domain)
+4. [Setting a 'www' subdomain (optional)](#setting-up-the-www-subdomain)
 
 Note: We connect to your domains using **CNAME records** only.
 
@@ -32,7 +33,7 @@ Back in the bearblog dashboard, add the domain to the Custom Domain field.
 
 ![TLS Setup](https://i.imgur.com/qU70UZv.png)
 
-## Set up the www subdomain
+## Setting up the www subdomain
 
 If you would like to have a *www* subdomain (eg: https://www.example.com) add the following DNS record:
 |Type|Name|Content|TTL|
