@@ -24,7 +24,9 @@ _Note that DNS records can sometimes take a few minutes to propagate. You can ch
 
 ## Adding your custom domain to Bear
 
-Back in the Bear dashboard, add the domain to the Custom Domain field. 
+Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain to the **Custom domain** field. 
+
+If you get the error *"CNAME record for 'your-domain' has not been set correctly"*, revert to [step 1](#adding-dns-records).
 
 ## Setting up HTTPS on your custom domain
 
