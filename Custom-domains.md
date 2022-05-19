@@ -21,7 +21,7 @@ Once you have a domain registered with a domain registrar (preferably [Cloudflar
 
 Go to your domain in your browser. It should show this page:
 
-[[https://i.imgur.com/KgqVXRm.png|width=400px]]
+[[https://i.imgur.com/KgqVXRm.png|width=500px]]
 
 If this page is not showing, then there is an issue with your DNS record setup.
 
@@ -40,7 +40,7 @@ Back in the Bear dashboard, add the domain to the Custom Domain field.
 - Create a CNAME record as stated above.
 - Go to tab SSL-TLS on the Cloudflare page and select your SSL/TLS encryption mode to `Flexible`.
 
-![TLS Setup](https://i.imgur.com/qU70UZv.png)
+[[https://i.imgur.com/qU70UZv.png|width=500px]]
 
 ## Setting up the www subdomain
 
