@@ -1,4 +1,4 @@
-Note: We connect to your domains using **CNAME records** only.
+*Note: We connect to your domains using **CNAME records** only.*
 
 ## Adding DNS records
 
@@ -8,7 +8,7 @@ Once you have a domain registered with a domain registrar (preferably [Cloudflar
 |---|---|---|---|
 |CNAME|**@**|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
-*If you want the blog on a subdomain (eg: https://blog.example.com), substitute the **@** for **blog**.*
+*If you want the blog on a subdomain (eg: https://blog.your-domain.com), substitute the **@** for **blog**.*
 
 *If you're having an issue setting a root CNAME record [set a **www** subdomain instead](#setting-up-the-www-subdomain).)*
 
@@ -26,7 +26,7 @@ _Note that DNS records can sometimes take a few minutes to propagate. You can ch
 
 Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain **(including the subdomain)** to the *Custom domain* field. 
 
-*If you get the error "CNAME record for 'your-domain' has not been set correctly", revert to [step 2](#validating-your-custom-domain).*
+*If you get the error "CNAME record for 'your-domain.com' has not been set correctly", revert to [step 2](#validating-your-custom-domain).*
 
 ## Setting up HTTPS on your custom domain
 
@@ -39,15 +39,13 @@ Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the do
 
 ## Setting up the www subdomain
 
-For setting up a **www** subdomain (eg: https://www.example.com), use the following DNS record instead:
+For setting up a **www** subdomain (eg: https://www.your-domain.com), use the following DNS record instead:
 
 |Type|Name|Content|TTL|
 |---|---|---|---|
 |CNAME|**www**|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
-Then in your domain manager set up a page rule that forwards **@** (your root domain) to **www** (your subdomain).
-
-This will redirect all traffic from https://example.com to https://www.example.com.
+Then in your domain manager set up a page rule that forwards **@** (your root domain) to **www** (your subdomain) to redirect all traffic from https://your-domain.com to https://www.your-domain.com.
 
 *Note that there should only be one CNAME record.*
 
