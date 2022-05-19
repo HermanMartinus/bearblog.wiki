@@ -6,7 +6,7 @@ Once you have a domain registered with a domain registrar (preferably [Cloudflar
 
 |Type|Name|Content|TTL|
 |---|---|---|---|
-|CNAME|@|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
+|CNAME|**@**|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
 *If you want the blog on a subdomain (eg: https://blog.example.com), substitute the **@** for **blog**.*
 
@@ -18,15 +18,15 @@ Go to your domain in your browser. It should show this page:
 
 [[https://i.imgur.com/KgqVXRm.png|width=500px]]
 
-If this page is not showing, then there is an issue with your DNS record setup.
+*If this page is not showing, then there is an issue with your DNS record setup, revert to [step 1](#adding-dns-records).*
 
 _Note that DNS records can sometimes take a few minutes to propagate. You can check your DNS record propagation with [DNS Checker](https://dnschecker.org)_
 
 ## Adding your custom domain to Bear
 
-Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain to the **Custom domain** field. 
+Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain **(including the subdomain)** to the *Custom domain* field. 
 
-If you get the error *"CNAME record for 'your-domain' has not been set correctly"*, revert to [step 1](#adding-dns-records).
+*If you get the error "CNAME record for 'your-domain' has not been set correctly", revert to [step 2](#validating-your-custom-domain).*
 
 ## Setting up HTTPS on your custom domain
 
@@ -39,12 +39,15 @@ If you get the error *"CNAME record for 'your-domain' has not been set correctly
 
 ## Setting up the www subdomain
 
-If you would like to have a *www* subdomain (eg: https://www.example.com) add the following DNS record:
+For setting up a **www** subdomain (eg: https://www.example.com), use the following DNS record instead:
+
 |Type|Name|Content|TTL|
 |---|---|---|---|
-|CNAME|www|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
+|CNAME|**www**|shaped-krill-fusn49u0rpoovwvgh0i6za5w.herokudns.com|3600|
 
-Then in your domain manager set up a page rule that forwards *@* (your root domain) to *www* (your subdomain).
+Then in your domain manager set up a page rule that forwards **@** (your root domain) to **www** (your subdomain).
 
-This will redirect all traffic from https://example.com to https://www.example.com. Note that in this case the only CNAME record is the *www* subdomain.
+This will redirect all traffic from https://example.com to https://www.example.com.
+
+*Note that there should only be one CNAME record.*
 
