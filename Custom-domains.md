@@ -20,6 +20,7 @@ Once you have a domain registered with a domain registrar (preferably [Cloudflar
 ## Validating your custom domain
 
 Go to your domain in your browser. It should show this page:
+
 [[https://i.imgur.com/KgqVXRm.png|width=400px]]
 
 If this page is not showing, then there is an issue with your DNS record setup.
