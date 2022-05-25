@@ -1,4 +1,4 @@
-*Note: We connect to your domains using **CNAME records** only.*
+*Note: As of 25 May 2022 these instructions are deprecated. Follow the instructions in your dashboard.*
 
 ## Adding DNS records
 
