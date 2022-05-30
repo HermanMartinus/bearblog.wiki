@@ -32,6 +32,6 @@ For setting up a **www** subdomain (eg: https://www.your-domain.com), use the fo
 
 Then in your domain manager set up a page rule that forwards **@** (your root domain) to **www** (your subdomain) to redirect all traffic from https://your-domain.com to https://www.your-domain.com.
 
-### Extra info
+## Extra info
 
 Bear uses CNAME records so that the IP address remains dynamic to allow for the proxy server to change if necessary. It works with both IPv6 and IPv4 under the hood. 
