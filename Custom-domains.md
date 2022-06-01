@@ -22,6 +22,8 @@ _Note that DNS records can sometimes take a few minutes to propagate. You can ch
 
 Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain **(including the subdomain)** to the *Custom domain* field.
 
+If you are having serious problems setting up your DNS records, you can [email me](mailto:hi@bearblog.dev) with a screenshot of your records and a description of the problem. 
+
 ## Setting up the www subdomain
 
 For setting up a **www** subdomain (eg: https://www.your-domain.com), use the following DNS record instead:
