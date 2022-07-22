@@ -4,7 +4,7 @@ Posts can be created in the dashboard. They are automatically added to the blog 
 
 ## Pages
 
-Pages are posts which have the `Is page` flag checked. These do not show up in the blog feed. 
+Pages are posts which have `is_page` set to true. These do not show up in the blog feed. 
 
 ## Permalinks
 
