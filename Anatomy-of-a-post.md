@@ -19,36 +19,35 @@ show_in_feed: true
 
 # title
 
-The title of the post. It will show at the top of the post and on the blog list (assuming [is_page](#is-page) isn't set to true).
+The title of the post. It will show at the top of the post and on the blog list (assuming [is_page](#is-page) isn't set to `true`).
 
 # link 
 *optional*
 
 The **relative** link to the page. For example, if the link is set to `i-like-bears` this will show up at `https://subdomain.bearblog.dev/i-like-bears` or `https://customdomain.com/i-like-bears`.
 
-This will be automatically generated from the title if not explicitly set. For example, a title of `This is a post` will automatically generate a link of `this-is-a-post`.
+This will be automatically generated from the title if not explicitly set. A title of `This is a post` will automatically generate a link of `this-is-a-post`.
 
 # canonical_url
 *optional*
 
-The canonical url is a meta element representing the "original" piece of writing in order for search engines to determine which one to index. If this post is the original the `canonical_url` can be left blank and will default to pointing to *this* post. If the post is a repost of content available elsewhere online, set the `canonical_url` to the url of the original post. 
+The canonical url is a meta element representing the "original" piece of writing in order for search engines to determine which one to index. If *this* post is the original the `canonical_url` can be left blank and will default to pointing to *this* post. If the post is a repost of content elsewhere online, set the `canonical_url` to the url of the original post. 
 
 ## published_date
 *optional - default: now*
 
 The date at which the article is to be published. This can be left blank to post *now* or be set using the following standard: `YYYY-MM-DD`
 
-If the `published_date` is set to a future date the the post will only show in the blog list or the discovery feed (assuming `show_in_feed` is `true`) on that date at midnight UTC. 
+If the `published_date` is set to a future date the the post will only show in the blog list or the discovery feed (assuming [make_discoverable](#show_in_feed) is `true`) on the specified date at midnight UTC. 
 
-To select a time to post, this can be done by setting the date in this format: `YYYY-MM-DD HH:MM+TZ` (`2022-02-13 12:30+08:00` if the timezone is +8:00) or simply as `YYYY-MM-DD HH:MM` UTC.
-
+To select a time to post set the date in the format `YYYY-MM-DD HH:MM` at **UTC**.
 
 ## is_page
 *optional - default: false*
 
-This attribute specifies whether the post should function as a page. If set to `true` the post will not show up in the blog list, will not have the title set at the header, and will act for all intents and purposes as a page and not a blog post.
+This attribute specifies whether the post should function as a page or a blog post. If set to `true` the post will not show up in the blog list, will not have the title set at the header, and will act for all intents and purposes as a page and not a blog post.
 
-The page can be linked in the navigation bar of the blog using it's link. For example `[About me](/about-me/)` where the post (or page) has the `link` attribute set to `about-me`.
+The page can be linked in the navigation bar of the blog using its link. For example: `[About me](/about-me/)` can be added where the post (or page) has the `link` attribute set to `about-me`.
 
 ## meta_description
 *optional - default: first 160 characters of content*
@@ -63,7 +62,7 @@ This is a link to an image that will display when the link to this post is share
 ## tags
 *optional*
 
-A comma-separated list of tags which can be used for categorising the blog posts. This will auto-generate links in the blog list that can be used to filter posts. It can also be used to create custom blog list pages using the filtered lists. 
+A comma-separated list of tags which can be used for categorising the blog posts. This will auto-generate links in the blog list which can be used to filter posts. It can also be used to create custom blog list pages using the filtered lists.
 
 ## make_discoverable
 *optional - default: true*
