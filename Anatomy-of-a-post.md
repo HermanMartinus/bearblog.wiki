@@ -2,20 +2,33 @@ Posts use a strict Markdown syntax, both for setting the post info such as title
 
 The header content needs to be contained between two `---` with each item on a separate line.
 
-# Available headers
+```
+---
+title: I like Bears
+link: i-like-bears
+canonical_url: https://example.com/i-like-bears
+published_date: 2022-12-30
+is_page: false
+meta_description: Bears are pretty cool, according to science.
+meta_image: https://i.imgur.com/3jxqrKP.jpeg
+tags: bears, writing, thoughts
+show_in_feed: true
+---
+```
 
-## title
 
-The title of the post. It will show at the top of the post and on the blog list (assuming `is_page` isn't set to true.
+# title
 
-## link 
+The title of the post. It will show at the top of the post and on the blog list (assuming [is_page](#is-page) isn't set to true).
+
+# link 
 *optional*
 
 The **relative** link to the page. For example, if the link is set to `i-like-bears` this will show up at `https://subdomain.bearblog.dev/i-like-bears` or `https://customdomain.com/i-like-bears`.
 
 This will be automatically generated from the title if not explicitly set. For example, a title of `This is a post` will automatically generate a link of `this-is-a-post`.
 
-## canonical_url
+# canonical_url
 *optional*
 
 The canonical url is a meta element representing the "original" piece of writing in order for search engines to determine which one to index. If this post is the original the `canonical_url` can be left blank and will default to pointing to *this* post. If the post is a repost of content available elsewhere online, set the `canonical_url` to the url of the original post. 
