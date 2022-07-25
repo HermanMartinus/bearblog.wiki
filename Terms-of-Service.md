@@ -6,10 +6,13 @@ Please read this Agreement carefully before accessing or using our Services. By 
 
 Our Services are not directed to children. Access to and use of our Services is only for those over the age of 18. If you are younger than this, you may not register for or use our Services. Any person who registers as a user or provides their personal information to our Services represents that they are 18 years of age or older.
 
-## 1. Your bearblog.dev Account
-If you create a blog on bearblog.dev, you get to use a Bear-owned subdomain, such as example.bearblog.dev. You must not engage in "domain squatting," claim an unreasonable number of subdomains (as determined by us), or sell access to any subdomains. You are responsible for maintaining the security of your account and blog, and you are fully responsible for all activities that occur under the account and any other actions taken in connection with the blog. You must immediately notify Bear of any unauthorized uses of your blog, your account, or any other breaches of security. You must be a human. Accounts registered by automated methods are not permitted. Bear will not be liable for any acts or omissions by you, including any damages of any kind incurred as a result of such acts or omissions.
+## 1. Your bearblog.dev account
+If you create a blog on bearblog.dev, you get to use a Bear-owned subdomain, such as example.bearblog.dev. **You must not engage in "domain squatting,"** claim an unreasonable number of subdomains (as determined by us), **or sell access to any subdomains**. You are responsible for maintaining the security of your account and blog, and you are fully responsible for all activities that occur under the account and any other actions taken in connection with the blog. You must immediately notify Bear of any unauthorized uses of your blog, your account, or any other breaches of security. You must be a human. Accounts registered by automated methods are not permitted. Bear will not be liable for any acts or omissions by you, including any damages of any kind incurred as a result of such acts or omissions.
 
-## 2. Responsibility of Users
+## 1.1. Backlinks and spam
+Your blog can not be used purely as a promotional tool to increase the number of backlinks to other resources on the internet (as determined by us). This will result in your blog being terminated and your account being blocked. 
+
+## 2. Responsibility of users
 If you operate a blog, post material to bearblog.dev, post links on bearblog.dev, or otherwise make (or allow any third party to make) material available (any such material, "Content"), you are entirely responsible for the content of, and any harm resulting from, that Content or your conduct. That is the case regardless of what form the Content takes, which includes, but is not limited to text, photo, video, audio, or code. By making Content available, you represent and warrant that:
 
 the downloading, copying and use of the Content will not infringe the proprietary rights, including but not limited to the copyright, patent, trademark or trade secret rights, of any third party;
@@ -24,6 +27,9 @@ you have, in the case of Content that includes computer code, accurately categor
 By submitting Content to Bear for inclusion on your blog, you grant Bear a world-wide, royalty-free, and non-exclusive license to reproduce, modify, adapt and publish the Content solely for the purpose of displaying, distributing, and promoting your blog. If you delete Content, Bear will use reasonable efforts to remove it from bearblog.dev, but you acknowledge that caching or references to the Content may not be made immediately unavailable.
 
 Without limiting any of those representations or warranties, Bear has the right (though not the obligation) to, in Bear's sole discretion, (i) reclaim your blog's URL due to prolonged inactivity, (ii) refuse or remove any content that, in Bear's reasonable opinion, violates any Bear policy or is in any way harmful or objectionable, or (iii) terminate or deny access to and use of bearblog.dev to any individual or entity for any reason. Bear will have no obligation to provide a refund of any amounts previously paid.
+
+## 2.2. NSFW content
+Bear cannot host NSFW content as it affects the search-ability of all blog content due to search engine restrictions. 
 
 ## 3. HTTPS
 We offer free HTTPS on all bearblog.dev blogs by default, including those using custom domains, via Let's Encrypt. By signing up and using a custom domain on bearblog.dev, you authorize us to act on the domain name registrant's behalf (by requesting the necessary certificates, for example) for the sole purpose of providing HTTPS on your blog.
