@@ -1,9 +1,6 @@
-Posts use a strict Markdown syntax, both for setting the post information (such as title and link), as well as for writing the content. 
-
-The post information needs to be at the top of the page and contained between two `---`, with each item on a separate line.
+The post information needs to be at the top of the page above the `___`, with each item on a separate line.
 
 ```
----
 title: I like Bears
 link: i-like-bears
 canonical_url: https://example.com/i-like-bears
@@ -13,9 +10,10 @@ meta_description: Bears are pretty cool, according to science.
 meta_image: https://i.imgur.com/3jxqrKP.jpeg
 tags: bears, writing, thoughts
 make_discoverable: true
----
-```
+___
 
+Here is my article outlining the philosophy of the bears.
+```
 
 # title
 
@@ -68,3 +66,7 @@ A comma-separated list of tags used for categorising the blog posts. This will a
 *optional (default: true)*
 
 This allows the post to be discovered in the [Bear Blog discovery feed](https://bearblog.dev/discover/). It is set to true by default.
+
+# content
+
+Content is all the text below the `___`. This is written in Markdown and will be parsed to HTML when the page is rendered.
