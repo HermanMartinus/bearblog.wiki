@@ -49,6 +49,7 @@ This is a link to an image that will display when the link to this blog is share
 The [html lang attribute](https://www.w3schools.com/tags/ref_language_codes.asp) to specify the language of the blog.
 
 # custom_meta_tag
+*optional*
 
 This tag can be used for validating domain ownership with third-party services (like email capture). The structure of a meta tag is strictly `<meta name='' property='' content='' />`
 
