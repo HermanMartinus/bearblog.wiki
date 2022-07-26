@@ -21,7 +21,7 @@ The title will show at the top of the blog and in all blog references.
 # bear_domain 
 *optional (default: your username)*
 
-This is the `.bearblog.dev` web address. For example <herman.bearblog.dev>
+This is the `.bearblog.dev` web address. For example herman.bearblog.dev
 
 # custom_domain
 *optional*
