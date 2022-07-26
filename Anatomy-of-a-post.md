@@ -12,7 +12,7 @@ tags: bears, writing, thoughts
 make_discoverable: true
 ___
 
-Here is my article outlining the philosophy of the bears.
+Here is my article outlining why bears are dope.
 ```
 
 # title
