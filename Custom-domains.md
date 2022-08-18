@@ -8,6 +8,8 @@ Once you have a domain registered with a domain registrar, add the following DNS
 
 *If you want the blog on a subdomain (eg: https://blog.your-domain.com), substitute the **@** for **blog**.*
 
+*If you want a `www` subdomain as well, set up a redirect (URL forwarder) from `www` to `@` in your domain registrar. 
+
 *If you're having an issue setting a root CNAME record [set a **www** subdomain instead](#setting-up-the-www-subdomain).)*
 
 ## Validating your custom domain
