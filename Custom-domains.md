@@ -8,9 +8,9 @@ Once you have a domain registered with a domain registrar, add the following DNS
 
 *If you want the blog on a subdomain (eg: https://blog.your-domain.com), substitute the **@** for **blog**.*
 
-*If you want a `www` subdomain as well, set up a redirect (URL forwarder) from `www` to `@` in your domain registrar. 
+*If you want a ***www*** subdomain as well, set up a redirect (URL forwarder) from ***www*** to ***@*** in your domain registrar.*
 
-*If you're having an issue setting a root CNAME record [set a **www** subdomain instead](#setting-up-the-www-subdomain).)*
+*If you're having an issue setting a root CNAME record [go here](#problems-setting-a-root-cname).*
 
 ## Validating your custom domain
 
@@ -22,13 +22,15 @@ _Note that DNS records can sometimes take a few minutes to propagate. You can ch
 
 ## Adding your custom domain to Bear
 
-Back in the [Bear dashboard](https://bearblog.dev/dashboard/domain/), add the domain **(including the subdomain)** to the *Custom domain* field.
+Back in the [Bear dashboard](https://bearblog.dev/dashboard/), add the domain **(including the subdomain)** to the *custom_domain* field in the header.
 
 *If you receive an SSL error on your first load, reload the page. It is likely that your SSL certificate is being issued.*
 
 *If you are having serious problems setting up your DNS records, you can [email me](mailto:hi@bearblog.dev) with a screenshot of your records and a description of the problem.*
 
-## Setting up the www subdomain
+## Problems setting a root CNAME
+
+If you're having an issue setting a **@** CNAME record (some DNS providers have this issue) you can instead set a **www** subdomain then forward your root requests to it. 
 
 For setting up a **www** subdomain (eg: https://www.your-domain.com), use the following DNS record instead:
 
