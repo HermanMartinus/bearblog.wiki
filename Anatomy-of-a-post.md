@@ -29,7 +29,12 @@ This will be automatically generated from the title if not explicitly set. A tit
 # canonical_url
 *optional*
 
-The canonical url is a meta element representing the "original" piece of writing in order for search engines to determine which one to index. If *this* post is the original, the `canonical_url` can be left blank and will default to pointing to *this* post. If the post is a repost of content elsewhere online, set the `canonical_url` to the url of the original post. 
+The canonical url is a meta element representing the "original" piece of writing in order for search engines to determine which one to index. If *this* post is the original, the `canonical_url` can be left blank and will default to pointing to *this* post. If the post is a repost of content elsewhere online, set the `canonical_url` to the url of the original post.
+
+# lang
+*optional*
+
+The lang attribute sets the language of the post in the html. This will default to the `lang` of the blog (set in the dashboard) which in turn defaults to `en`.
 
 # published_date
 *optional (default: now)*
