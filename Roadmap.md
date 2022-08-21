@@ -1,11 +1,18 @@
 ## Planned
 - Blog import via RSS (or something)
+- Upvote to view ratio in analytics
+- Many more themes
 
 ## Under consideration
+- Bear emailer
 - [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 - Blog API
+- Blog control API
 
 ## Completed
+- Custom themes
+- Multi-language support
+- Comprehensive analytics
 - IPV6 support
 - SSL certificates for custom domains
 - Better algorithm for discover feed
