@@ -1,18 +1,17 @@
 ## Planned
-- Blog import/export
-- Better algorithm for discover feed
-- CDN for user blogs
-- Universal "Add to feed" option
-- [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
-
+- Blog import via RSS (or something)
 
 ## Under consideration
-
-- IPV6 support
+- [LaTeX support](https://github.com/HermanMartinus/bearblog/wiki/Mathematical-notation)
 - Blog API
-- SSL certificates for custom domains
 
 ## Completed
+- IPV6 support
+- SSL certificates for custom domains
+- Better algorithm for discover feed
+- CDN for user blogs
+- Universal "make_discoverable" option
+- Export blog 
 - Code highlighting
 - Email subscriber list
 - Update email address functionality
